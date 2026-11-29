@@ -9,6 +9,9 @@ Semantic Versioning while the project is public-alpha software.
 
 ### Changed
 
+- Pin CI and package publishing to Ubuntu 24.04 so the pinned Python 3.12.10
+  remains available when the ubuntu-latest runner image advances.
+
 - Label the README coverage badge as the enforced 75% gate rather than a stale
   measured result, and link the available PyCharm integration and setup guide.
 
