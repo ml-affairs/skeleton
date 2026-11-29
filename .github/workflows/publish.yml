@@ -12,7 +12,8 @@ permissions:
 jobs:
   pypi:
     name: Publish to PyPI
-    runs-on: ubuntu-latest
+    # Match CI so release checks use the same Python-compatible runner image.
+    runs-on: ubuntu-24.04
     environment:
       name: pypi
       url: https://pypi.org/p/skeleton-replay
