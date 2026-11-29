@@ -7,6 +7,11 @@ Semantic Versioning while the project is public-alpha software.
 
 ## Unreleased
 
+### Changed
+
+- Label the README coverage badge as the enforced 75% gate rather than a stale
+  measured result, and link the available PyCharm integration and setup guide.
+
 ## [0.11.0] - 2026-07-25
 
 ### Added
