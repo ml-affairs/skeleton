@@ -7,6 +7,39 @@ Semantic Versioning while the project is public-alpha software.
 
 ## Unreleased
 
+### Changed
+
+- Pin CI and package publishing to Ubuntu 24.04 so the pinned Python 3.12.10
+  remains available when the ubuntu-latest runner image advances.
+
+- Label the README coverage badge as the enforced 75% gate rather than a stale
+  measured result, and link the available PyCharm integration and setup guide.
+
+## [0.11.0] - 2026-07-25
+
+### Added
+
+- Added generated `architecture_views` snapshot projections for actor/class,
+  module, package, and detail views so reports and IDEs can consume higher-level
+  runtime architecture without changing raw `trace.jsonl` evidence.
+- Added progressive high-level report modes for Actor/Class, Module, Package,
+  and Detail, with Detail retaining the private/internal callable toggle.
+- Added right-click one-level drilldowns inside high-level aggregate boxes,
+  including package-to-module, module-to-class/function, and class-to-method
+  child graphs with replay-window evidence and file/database resource
+  boundaries.
+- Added a noisy large-graph fixture that exercises collapsed internal calls,
+  cross-boundary package/module edges, file/database resources, and high-level
+  report behavior.
+
+## [0.10.0] - 2026-07-20
+
+### Added
+
+- Added public `trace(...)` and `TraceSession.trace(...)` context managers for tracing in-process callables while still generating the full Skeleton artifact set.
+- Added the `skeleton_trace` pytest fixture so scenario tests can trace code with active fixtures and monkeypatches.
+- Callable traces now default artifacts to `<project-root>/.skeleton/<label>/latest/` when no explicit output directory is configured.
+
 ## [0.9.0] - 2026-07-17
 
 ### Added

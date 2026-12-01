@@ -11,7 +11,8 @@ permissions:
 
 jobs:
   quality:
-    runs-on: ubuntu-latest
+    # Keep the runner compatible with the Python patch pinned in .python-version.
+    runs-on: ubuntu-24.04
 
     steps:
       - name: Check out repository
