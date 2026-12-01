@@ -11,14 +11,15 @@ permissions:
 
 jobs:
   quality:
-    runs-on: ubuntu-latest
+    # Keep the runner compatible with the Python patch pinned in .python-version.
+    runs-on: ubuntu-24.04
 
     steps:
       - name: Check out repository
         uses: actions/checkout@v7
 
       - name: Set up Python
-        uses: actions/setup-python@v6
+        uses: actions/setup-python@v7
         with:
           python-version-file: .python-version
 

@@ -1,7 +1,7 @@
 # skeleton
 
 [![CI](https://github.com/ml-affairs/skeleton/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/ml-affairs/skeleton/actions/workflows/ci.yml)
-![Coverage](https://img.shields.io/badge/coverage-86%25-brightgreen)
+[![Coverage gate](https://img.shields.io/badge/coverage%20gate-75%25-brightgreen)](Makefile)
 ![Python](https://img.shields.io/badge/python-3.11%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
@@ -338,6 +338,11 @@ objects, batch jobs, web-app internals, or library calls. The application being
 traced does not need to be a CLI application. Pytest tracing covers projects
 whose existing tests already exercise useful behavior.
 
+The PyCharm integration is already available as
+[Skeleton Replay](https://plugins.jetbrains.com/plugin/32807-skeleton-replay).
+Its [source and setup guide](https://github.com/ml-affairs/skeleton-replay-plugin)
+cover report loading and Follow in IDE.
+
 Planned integrations:
 
 - `run-module`: support module execution such as
@@ -348,8 +353,6 @@ Planned integrations:
 - live web request tracing: trace one request or handler inside a running
   FastAPI, Flask, Django, or Starlette app through middleware or a capture
   context.
-- PyCharm plugin: a thin IDE frontend that invokes Skeleton with the configured
-  interpreter and opens the generated report.
 
 See [`docs/api/python-api.md`](docs/api/python-api.md) and
 [`docs/development/README.md`](docs/development/README.md).
